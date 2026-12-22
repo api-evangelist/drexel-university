@@ -66,7 +66,7 @@
 
 Drexel University is a private research university in Philadelphia, Pennsylvania, with roughly 24,000 students and a Carnegie R1 (very high research activity) classification. Drexel is internationally known for its cooperative education (co-op) program, which embeds full-time professional work experience into undergraduate degrees. Core enterprise systems run on Ellucian Banner, surfaced to students and staff through the DrexelOne portal. Drexel does not publish a public developer API, OpenAPI specification, SDK, or open data portal; the organization's GitHub org (drexel-university) currently lists no public repositories, and library, catalog, and IT service pages do not expose documented integration endpoints. This profile is maintained as a tier-3 no-public-API index entry.
 
-**Areas:** Higher Education · University · Research · Philadelphia
+**Areas:** Higher Education · University · Research · Philadelphia · Undergraduate Programs · Graduate Programs · Cooperative Education · Research University · Online Education · Admissions - Higher Education - University - Research - Philadelphia
 
 ## Drexel University on APIs.io
 
@@ -87,17 +87,19 @@ Authentication, trust centre, and vulnerability disclosure.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://drexel.edu)
+- [Support](https://www.online.drexel.edu/support/supporting-documents.aspx)
+- [Privacy policy](https://drexel.edu/privacy/)
 
 ## API Evangelist rating
 
-**Kin Score 4.6** — minimal · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 3.7** — minimal · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 39.3 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
-| Operational transparency | 5.3 |
+| Operational transparency | 4.8 |
 | Developer ergonomics | 9.5 |
 | Access clarity | 0.0 |
 
@@ -124,8 +126,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 5.9** — Education & Research
+**Regulatory alignment 0.0** — Education & Research
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/drexel-university/](https://apis.io/providers/drexel-university/).
 
